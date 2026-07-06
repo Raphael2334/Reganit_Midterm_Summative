@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+h1 {
+    margin-bottom: 24px;
+    text-align: center;
+    color: #007bff;
+}
+
+.container {
+    width: min(90vw, 600px);
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 24px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.field {
+    margin-bottom: 16px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.field input,
+.field select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.button-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 24px;
+}
+
+.button-row button {
+    padding: 12px 18px;
+    border: none;
+    background-color: #007bff;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-right: 8px;
+}
+
+.button-row button:hover {
+    background-color: #0056b3;
+}
+
+.button-row button:last-child {
+    background-color: #6c757d;
+}
+
+.button-row button:last-child:hover {
+    background-color: #5a6268;
+}
+
+.counter {
+    font-size: 14px;
+    color: #65e9e9;
+}
+
+.output-area {
+    margin-top: 24px;
+    padding: 18px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #f1f3f5;
+    min-height: 140px;
+    white-space: pre-wrap;
+}
+
+.info-box {
+    margin-top: 32px;
+    padding: 16px;
+    border: 1px dashed #999;
+    background: #fcfcfc;
+}
+
+.info-box h2 {
+    margin-top: 0;
+    font-size: 18px;
+}
+
+.info-box p {
+    margin: 4px 0;
+}
